@@ -1,0 +1,253 @@
+<html lang="en">
+<head>
+    <title>VGen </title>
+    <link rel="shortcut icon" href="./src/vgen_logo.png" type="image/x-icon">
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+
+</head>
+<body class="h-screen flex flex-col overflow-auto" >
+     <header class=" flex items-center justify-between bg-gray-700 flex-shrink-0 ">
+        <div class="flex  mt-0">
+          <img src="src/vgen_logo.png" alt="logo"class="w-14 h-15 mt-1 ml-2 mb-1">
+          <div class="relative w-72 my-4 ml-5">
+            <!-- Search icon -->
+            <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
+            <i class="fa fa-search"></i>
+            </span>
+            <input type="text" placeholder="Search"
+            class="bg-white pl-10 pr-3 py-1 rounded-full border border-gray-400 w-full">
+          </div>
+        </div>
+        <div class=" flex items-center space-x-5">
+          <!--GET PRO-->
+           <a class="text-white font-semibold ">Get Pro</a>
+           <!--SIGN IN-->
+            <a href="overlay.html"class="login-btn bg-gradient-to-r from-blue-300 to-blue-700 
+              hover:from-blue-700 hover:to-blue-300 
+              transition-all duration-500 rounded px-4 py-2 mr-4 text-white font-semibold">
+            Sign in</a>
+        </div>
+     </header>
+
+     <section class="flex  bg-gray-500 h-8 ">
+
+
+      <!--Hamburger-->
+      <div class="md:hidden" >
+        <button id="menu-btn" class="px-4 py-1 text-gray-700 hover:bg-gray-700 focus:outline-none">
+            <i class="fa fa-bars text-gray-100 text-2xl"></i>
+         </button>
+      </div>
+
+      <!-- title -->
+      <div class="flex ">
+         <p class="text-lg text-gray-100 font-semibold hover:bg-gray-700 px-3">Python</p>
+      </div>
+    </section>
+
+
+     <section class="flex h-[90vh]">
+        <!-- vertical tab-->
+         <div id="sidebar" class="overflow-y-auto flex-shrink-0 hidden md:block w-64 bg-gray-700 text-gray-100 p-4 h-full">
+            
+            <h2 class="text-xl font-bold mb-4">Python Tutorial</h2>
+
+             <a href="python_intro.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Introduction</a>
+             <a href="python_install.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Installation</a>
+             <a href="python_comment.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python command</a>
+             <a href="python_variables.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Variables</a>
+             <a href="python_input&output.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Input & Output</a>
+             <a href="python_keywords.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Keywords</a>
+             <a href="python_identifiers.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Identifiers</a>
+             <a href="python_datatypes.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Data Types</a>
+             <a href="python_numbers.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Numbers</a>
+             <a href="python_strings.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Strings</a>
+             <a href="python_booleans.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Booleans</a>
+             <a href="python_operators.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Operators</a>
+             <a href="python_lists.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600 active-link">Python Lists</a>
+             <a href="python_tuples.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Tuples</a>
+             <a href="python_dictionaries.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Dictionaries</a>
+             <a href="python_if...else.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python If...Else</a>
+             <a href="python_match.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Match</a>
+             <a href="python_while.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python While Loops</a>
+             <a href="python_for.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python For Loops</a>
+             <a href="python_functions.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Functions</a>
+             <a href="python_decorators.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Decorators</a>
+             <a href="python_range.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Range</a>
+             <a href="python_lambda.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Lambda</a>
+             <a href="python_arrays.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Arrays</a>
+             <a href="python_oop.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python OOP</a>
+             <a href="python_classesobject.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Classes/Object</a>
+             <a href="python_inheritance.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Inheritance</a>
+             <a href="python_iterators.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Iterators</a>
+             <a href="python_polymorphism.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Polymorphism</a>
+             <a href="python_scope.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Scope</a>
+             <a href="python_modules.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Modules</a>
+             <a href="python_dates.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Dates</a>
+             <a href="python_math.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Math</a>
+             <a href="python_json.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python JSON</a>
+             <a href="python_regex.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python RegEx</a>
+             <a href="python_pip.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python PIP</a>
+             <a href="python_tryexcept.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Try...Except</a>
+             <a href="python_stringformatting.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python String Formatting</a>
+             <a href="python_none.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python None</a>
+             <a href="python_userinput.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python User Input</a>
+             <a href="python_virtualenv.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python VirtualEnv</a>
+             <br>
+             <!-- File Handling Section -->
+             <h2 class="text-xl font-bold mb-4">File Handling</h2>
+             <a href="python_filehandling.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python File Handling</a>
+             <a href="python_readfiles.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Read Files</a>
+             <a href="python_writecreatefiles.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Write/Create Files</a>
+             <a href="python_deletefiles.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Delete Files</a>
+        </div>
+        <!-- content-->
+        <div class="flex flex-col p-6 bg-gray-350 overflow-y-auto">
+            <h2 class="text-4xl lg:text-6xl font-bold mb-4 justify-items text-center "> Python Lists </h2>
+            <div class="flex items-center justify-between w-full px-4">
+            <!-- Back button -->
+              <a href="python_operators.html" class="bg-gradient-to-r from-blue-300 to-blue-700 hover:from-blue-700 hover:to-blue-300 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-2xl">&#8249;</span>
+                 <span class="text-1xl">Previous</span>
+              </a>
+
+              <!-- Next button -->
+              <a href="python_tuples.html" class="bg-gradient-to-r from-blue-700 to-blue-300 hover:from-blue-300 hover:to-blue-700 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-1xl">Next</span>
+                <span class="text-2xl">&#8250;</span>
+              </a>
+           </div>
+            <hr class="my-4 border-t-2 border-gray-200 w-full">
+
+            <p>
+              A <strong>list</strong> is an <strong>ordered collection of items</strong> in Python.  
+              Lists are <strong>mutable</strong>, which means you can change, add, or remove items after creating them.  
+              Lists can store elements of <strong>different types</strong> like numbers, strings, or even other lists.
+            </p>
+            
+            <h3 class="text-xl font-semibold mt-4">Creating Lists:</h3>
+            <pre class="bg-gray-800 text-green-300 p-3 rounded mt-3">
+            # List of strings
+            fruits = ["apple", "banana", "cherry"]
+            
+            # List of numbers
+            numbers = [10, 20, 30]
+            
+            # Mixed data types
+            mixed = [1, "Python", 3.14]
+            
+            # Empty list
+            empty = []
+            </pre>
+            
+            <h3 class="text-2xl font-semibold mt-4">Accessing List Items:</h3>
+            <ul class="list-disc ml-6 mt-2">
+              <li><strong>Indexing:</strong> Access items by position. <code>fruits[0]</code> → 'apple'</li>
+              <li><strong>Negative Indexing:</strong> Access from the end. <code>fruits[-1]</code> → 'cherry'</li>
+              <li><strong>Slicing:</strong> Get a range of items. <code>fruits[0:2]</code> → ['apple', 'banana']</li>
+            </ul>
+            
+            <h3 class="text-2xl font-semibold mt-4">Common List Methods:</h3>
+            <p>These methods help you manipulate lists easily:</p>
+            <table  class="table-auto border-collapse border border-gray-400 w-full text-left mt-4">
+              <thead style="background-color:#f2f2f2;">
+                <tr>
+                  <th>Method</th>
+                  <th>Description</th>
+                  <th>Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>append(item)</code></td>
+                  <td>Adds an item to the end of the list</td>
+                  <td><code>fruits.append("orange")</code></td>
+                </tr>
+                <tr>
+                  <td><code>insert(index, item)</code></td>
+                  <td>Inserts an item at a specific index</td>
+                  <td><code>fruits.insert(1, "mango")</code></td>
+                </tr>
+                <tr>
+                  <td><code>remove(item)</code></td>
+                  <td>Removes the first occurrence of an item</td>
+                  <td><code>fruits.remove("banana")</code></td>
+                </tr>
+                <tr>
+                  <td><code>pop()</code></td>
+                  <td>Removes and returns the last item</td>
+                  <td><code>fruits.pop()</code></td>
+                </tr>
+                <tr>
+                  <td><code>sort()</code></td>
+                  <td>Sorts the list in ascending order</td>
+                  <td><code>numbers.sort()</code></td>
+                </tr>
+                <tr>
+                  <td><code>reverse()</code></td>
+                  <td>Reverses the order of the list</td>
+                  <td><code>fruits.reverse()</code></td>
+                </tr>
+                <tr>
+                  <td><code>len()</code></td>
+                  <td>Returns the number of items</td>
+                  <td><code>len(fruits)</code></td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <h3 class="text-2xl font-semibold mt-4">Example in Code:</h3>
+            <pre class="bg-gray-800 text-green-300 p-3 rounded mt-3">
+            fruits = ["apple", "banana", "cherry"]
+            
+            # Add an item
+            fruits.append("orange")
+            
+            # Insert an item at index 1
+            fruits.insert(1, "mango")
+            
+            # Remove an item
+            fruits.remove("banana")
+            
+            # Access items
+            print(fruits[1])   # 'mango'
+            print(fruits[-1])  # 'orange'
+            
+            # Get length
+            print(len(fruits)) # 4
+            </pre>
+            
+            <h3 class="text-2xl font-semibold mt-4">Key Points:</h3>
+            <ul class="list-disc ml-6 mt-2">
+              <li>Lists are <strong>ordered</strong> – elements keep the order you added them in.</li>
+              <li>Lists are <strong>mutable</strong> – you can change, add, or remove items.</li>
+              <li>Lists can contain <strong>different data types</strong> in the same list.</li>
+              <li>Supports <strong>indexing, slicing, and iteration</strong> over elements.</li>
+              <li>Use built-in methods like <code>append()</code>, <code>insert()</code>, <code>remove()</code>, <code>pop()</code>, <code>sort()</code>, and <code>reverse()</code> to manage lists.</li>
+            </ul>
+            
+        
+            <hr class="my-4 border-t-2 border-gray-200 w-full">
+
+           <div class="flex items-center justify-between w-full px-4">
+            <!-- Back button -->
+              <a href="python_operators.html" class="bg-gradient-to-r from-blue-300 to-blue-700 hover:from-blue-700 hover:to-blue-300 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-2xl">&#8249;</span>
+                 <span class="text-1xl">Previous</span>
+              </a>
+
+              <!-- Next button -->
+              <a href="python_tuples.html" class="bg-gradient-to-r from-blue-700 to-blue-300 hover:from-blue-300 hover:to-blue-700 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-1xl">Next</span>
+                <span class="text-2xl">&#8250;</span>
+              </a>
+            </div>
+        </div>
+        
+     </section>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<html lang="en">
+<head>
+    <title>VGen </title>
+    <link rel="shortcut icon" href="./src/vgen_logo.png" type="image/x-icon">
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+
+</head>
+<body class="h-screen flex flex-col overflow-auto" >
+     <header class=" flex items-center justify-between bg-gray-700 flex-shrink-0 ">
+        <div class="flex  mt-0">
+          <img src="src/vgen_logo.png" alt="logo"class="w-14 h-15 mt-1 ml-2 mb-1">
+          <div class="relative w-72 my-4 ml-5">
+            <!-- Search icon -->
+            <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
+            <i class="fa fa-search"></i>
+            </span>
+            <input type="text" placeholder="Search"
+            class="bg-white pl-10 pr-3 py-1 rounded-full border border-gray-400 w-full">
+          </div>
+        </div>
+        <div class=" flex items-center space-x-5">
+          <!--GET PRO-->
+           <a class="text-white font-semibold ">Get Pro</a>
+           <!--SIGN IN-->
+            <a href="overlay.html"class="login-btn bg-gradient-to-r from-blue-300 to-blue-700 
+              hover:from-blue-700 hover:to-blue-300 
+              transition-all duration-500 rounded px-4 py-2 mr-4 text-white font-semibold">
+            Sign in</a>
+        </div>
+     </header>
+
+     <section class="flex  bg-gray-500 h-8 ">
+
+
+      <!--Hamburger-->
+      <div class="md:hidden" >
+        <button id="menu-btn" class="px-4 py-1 text-gray-700 hover:bg-gray-700 focus:outline-none">
+            <i class="fa fa-bars text-gray-100 text-2xl"></i>
+         </button>
+      </div>
+
+      <!-- title -->
+      <div class="flex ">
+         <p class="text-lg text-gray-100 font-semibold hover:bg-gray-700 px-3">Python</p>
+      </div>
+    </section>
+
+
+     <section class="flex h-[90vh]">
+        <!-- vertical tab-->
+         <div id="sidebar" class="overflow-y-auto flex-shrink-0 hidden md:block w-64 bg-gray-700 text-gray-100 p-4 h-full">
+            
+            <h2 class="text-xl font-bold mb-4">Python Tutorial</h2>
+
+             <a href="python_intro.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Introduction</a>
+             <a href="python_install.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Installation</a>
+             <a href="python_comment.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python command</a>
+             <a href="python_variables.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Variables</a>
+             <a href="python_input&output.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Input & Output</a>
+             <a href="python_keywords.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Keywords</a>
+             <a href="python_identifiers.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Identifiers</a>
+             <a href="python_datatypes.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Data Types</a>
+             <a href="python_numbers.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Numbers</a>
+             <a href="python_strings.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Strings</a>
+             <a href="python_booleans.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Booleans</a>
+             <a href="python_operators.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Operators</a>
+             <a href="python_lists.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Lists</a>
+             <a href="python_tuples.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Tuples</a>
+             <a href="python_dictionaries.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Dictionaries</a>
+             <a href="python_if...else.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python If...Else</a>
+             <a href="python_match.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Match</a>
+             <a href="python_while.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python While Loops</a>
+             <a href="python_for.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python For Loops</a>
+             <a href="python_functions.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Functions</a>
+             <a href="python_decorators.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Decorators</a>
+             <a href="python_range.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Range</a>
+             <a href="python_lambda.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Lambda</a>
+             <a href="python_arrays.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Arrays</a>
+             <a href="python_oop.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python OOP</a>
+             <a href="python_classesobject.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Classes/Object</a>
+             <a href="python_inheritance.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Inheritance</a>
+             <a href="python_iterators.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Iterators</a>
+             <a href="python_polymorphism.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Polymorphism</a>
+             <a href="python_scope.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Scope</a>
+             <a href="python_modules.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Modules</a>
+             <a href="python_dates.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Dates</a>
+             <a href="python_math.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Math</a>
+             <a href="python_json.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python JSON</a>
+             <a href="python_regex.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python RegEx</a>
+             <a href="python_pip.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python PIP</a>
+             <a href="python_tryexcept.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Try...Except</a>
+             <a href="python_stringformatting.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python String Formatting</a>
+             <a href="python_none.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python None</a>
+             <a href="python_userinput.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python User Input</a>
+             <a href="python_virtualenv.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python VirtualEnv</a>
+             <br>
+             <!-- File Handling Section -->
+             <h2 class="text-xl font-bold mb-4">File Handling</h2>
+             <a href="python_filehandling.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python File Handling</a>
+             <a href="python_readfiles.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600 active-link">Python Read Files</a>
+             <a href="python_writecreatefiles.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Write/Create Files</a>
+             <a href="python_deletefiles.html" class="block w-full text-left pl-3 py-1 hover:bg-gray-600">Python Delete Files</a>
+        </div>
+        <!-- content-->
+        <div class="flex flex-col p-6 bg-gray-350 overflow-y-auto">
+            <h2 class="text-4xl lg:text-6xl font-bold mb-4 justify-items text-center ">Python Read Files</h2>
+            <div class="flex items-center justify-between w-full px-4">
+            <!-- Back button -->
+              <a href="python_filehandling.html" class="bg-gradient-to-r from-blue-300 to-blue-700 hover:from-blue-700 hover:to-blue-300 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-2xl">&#8249;</span>
+                 <span class="text-1xl">Previous</span>
+              </a>
+
+              <!-- Next button -->
+              <a href="python_writecreatefiles.html" class="bg-gradient-to-r from-blue-700 to-blue-300 hover:from-blue-300 hover:to-blue-700 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-1xl">Next</span>
+                <span class="text-2xl">&#8250;</span>
+              </a>
+           </div>
+            <hr class="my-4 border-t-2 border-gray-200 w-full">
+        
+            <p>
+              Reading files is an essential part of working with data in Python.  
+              You can use the <code>open()</code> function with mode <code>"r"</code> (read) to read files.
+              It’s best practice to use the <code>with</code> statement because it automatically closes the file.
+            </p>
+            
+            <h3 class="text-2xl font-semibold mt-4">Read One Line</h3>
+            <pre class="bg-gray-800 text-green-300 p-3 rounded mt-3">
+            with open("test.txt", "r") as f:
+                print(f.readline())   # Reads the first line
+            </pre>
+            
+            <h3 class="text-2xl font-semibold mt-4">Read All Lines as a List</h3>
+            <pre class="bg-gray-800 text-green-300 p-3 rounded mt-3">
+            with open("test.txt", "r") as f:
+                lines = f.readlines()
+                print(lines)   # Returns a list of lines
+            </pre>
+            
+            <h3 class="text-2xl font-semibold mt-4">Read Entire File</h3>
+            <pre class="bg-gray-800 text-green-300 p-3 rounded mt-3">
+            with open("test.txt", "r") as f:
+                content = f.read()
+                print(content)   # Reads the full file as a string
+            </pre>
+            
+            <h3 class="text-2xl font-semibold mt-4">Loop Through a File</h3>
+            <p>You can loop through the file to read line by line (useful for large files):</p>
+            <pre class="bg-gray-800 text-green-300 p-3 rounded mt-3">
+            with open("test.txt", "r") as f:
+                for line in f:
+                    print(line.strip())
+            </pre>
+            
+            <h3 class="text-2xl font-semibold mt-4">Output Example</h3>
+            <pre class="bg-black text-white p-3 rounded">
+            Hello, Python!
+            Welcome to File Handling.
+            This is line 3.
+            </pre>
+            
+            <h3 class="text-2xl font-semibold mt-4">Key Points</h3>
+            <ul class="list-disc ml-6 mt-2">
+              <li><code>read()</code> → Reads the entire file as one string.</li>
+              <li><code>readline()</code> → Reads one line at a time.</li>
+              <li><code>readlines()</code> → Reads all lines and returns a list.</li>
+              <li>Looping through the file is memory efficient for large files.</li>
+              <li>Always use <code>with</code> to ensure the file closes automatically.</li>
+            </ul>
+            
+            
+
+            <hr class="my-4 border-t-2 border-gray-200 w-full">
+
+           <div class="flex items-center justify-between w-full px-4">
+            <!-- Back button -->
+              <a href="python_filehandling.html" class="bg-gradient-to-r from-blue-300 to-blue-700 hover:from-blue-700 hover:to-blue-300 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-2xl">&#8249;</span>
+                 <span class="text-1xl">Previous</span>
+              </a>
+
+              <!-- Next button -->
+              <a href="python_writecreatefiles.html" class="bg-gradient-to-r from-blue-700 to-blue-300 hover:from-blue-300 hover:to-blue-700 px-4 py-2 rounded flex items-center gap-2">
+                <span class="text-1xl">Next</span>
+                <span class="text-2xl">&#8250;</span>
+              </a>
+            </div>
+        </div>
+        
+     </section>
+
+</body>
+</html>
